@@ -168,7 +168,11 @@ Attendance is required and will be taken via a survey or activity in lecture.
 
 If you need to miss a lecture, please request an excused absence by filling out the form on our #unstyled-link("https://stuco.rs", "course website") at least 2 hours in advance. Please do not email us for excusals.
 
-*Every 3 excused absences convert into 1 unexcused absence.* Therefore, if you have 0 unexcused absences, you are allowed a maximum of 8 excused absences.
+Every request must include a reason. We will generally approve absences due to illness, family emergencies, job interviews, and academic conflicts (such as exams). Other reasons are approved at the discretion of the instructors. Absences without an approved request count as unexcused.
+
+*You may have at most 4 excused absences.* Any absence beyond your 4th counts as unexcused, regardless of the reason. If you have a documented emergency (such as hospitalization), please talk to us and we will handle it on a case-by-case basis.
+
+*Every 3 excused absences convert into 1 unexcused absence.*
 
 #pagebreak()
 
@@ -190,7 +194,11 @@ The most obvious consequence of this decision is that you will have access to a 
 
 == AI
 
-We recommend turning off any AI code assistants or agentic editors for this course. Learning Rust may require you to rewire parts of your thought process, and that rewiring is hindered when something else does your work for you. Remember that the goal here is not to pass the autograder, it is to learn a new programming language!
+*The use of AI tools on homework is prohibited.* This includes AI code assistants, agentic editors, and chatbots, and it applies to explaining concepts, not just writing code. If you don't understand something, read the documentation (#styled-link("https://doc.rust-lang.org/book/", "The Book"), #styled-link("https://doc.rust-lang.org/std/", "the standard library docs"), compiler error messages) or ask us! Learning to read the docs is a core part of learning Rust.
+
+Learning Rust may require you to rewire parts of your thought process, and that rewiring is hindered when something else does your work for you. Remember that the goal here is not to pass the autograder, it is to learn a new programming language!
+
+*Obvious use of AI on a homework will result in a negative score for that homework, equal to the homework's full point value (including any bonus points available).* For example, using AI on a homework worth 100 points with 20 bonus points available will result in a score of -120 points. Subsequent offenses may warrant further action, at the discretion of the instructors.
 
 == Late work <flexibility>
 
@@ -206,7 +214,7 @@ We anticipate that this course will require around 2-3 hours of your time a week
 
 To pass this course, students must:
 
-+ Attend lecture with *at most 2 unexcused absences*, where every 3 excused absences counts as 1 unexcused absence. Please carefully review the #unstyled-link(<attendance>)[attendance policy].
++ Attend lecture with *at most 2 unexcused absences*, where you may have at most 4 excused absences and every 3 excused absences counts as 1 unexcused absence. Please carefully review the #unstyled-link(<attendance>)[attendance policy].
 
 + Attain *at least 1000 points* through homework submissions, which are usually worth 100-150 points each. There will also be extra credit opportunities through bonus problems and feedback forms.
 
