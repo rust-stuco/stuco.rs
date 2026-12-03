@@ -80,6 +80,8 @@ So far, we've only seen code where memory safety is guaranteed at compile time.
 # `unsafe` in 2026
 
 * Rust's precise requirements for `unsafe` code are still being determined
+  * e.g., is it OK to have a `&mut T` and a `*mut T` to the same data at once?
+  * Current best guess is the Tree Borrows model, which you can check your code against with Miri
 * There's an entire book dedicated to `unsafe` Rust called the [Rustonomicon](https://doc.rust-lang.org/nomicon/)
 
 ---
@@ -134,6 +136,11 @@ encountering corrupted memory that they don't understand).
 Marking an _expression_ as `unsafe` allows doing things that are prohibited in regular Rust.
 
 ```rust
+struct SomeType<T> {
+    ptr: *const T,
+    some_usize: usize,
+}
+
 impl<T> SomeType<T> {
     pub fn as_ref(&self) -> &T {
         unsafe { &*self.ptr }
