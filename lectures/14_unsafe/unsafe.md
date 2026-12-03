@@ -156,7 +156,7 @@ impl<T> SomeType<T> {
 }
 ```
 
-* The caller can only call `decr` inside an unsafe block. 
+* The caller can only call `decr` inside an unsafe block.
 * The caller will want to be careful when calling `decr`
 
 ---
@@ -978,6 +978,19 @@ The reason that the team decide to port to Rust. (excerpted from https://github.
 
 ---
 
+# What's Next?
+
+* Lock Poisoning
+* Macros
+* Pinning
+* Variance and Subtyping
+* The Algebra of Types
+* Soundness and Completeness of Rust
+* Higher-Ranked Trait Bounds (HRTBs)
+* Trait Coherence and the Orphan Rule
+* Trait Solvers
+
+---
 
 # Course Goals
 
@@ -993,7 +1006,6 @@ We hope that we were able to achieve our goals, enabling you to achieve your own
 Terrance: When I took this course
 
 -->
-
 
 ---
 
