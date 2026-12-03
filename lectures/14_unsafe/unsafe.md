@@ -945,15 +945,15 @@ Also note that the linux project has adopted Rust (the first language other than
 -->
 
 ---
-class: image-right image-width-50
----
 
-# Fish 4.0
 
-* Completely rewritten in Rust by [Feb 27, 2025](https://fishshell.com/blog/new-in-40/)
+# Rewritten in Rust
 
-<img class="slide-image" style="--image-size: 1;" src="./fish-rewrite-in-rust.webp">
-
+* [Fish 4.0](https://fishshell.com/blog/new-in-40/): ported from C++ (Feb 2025)
+* [Ubuntu](https://documentation.ubuntu.com/release-notes/26.04/summary-for-lts-users/): `sudo-rs` and uutils coreutils by default since 25.10
+* [Turso](https://github.com/tursodatabase/turso): a from-scratch rewrite of SQLite
+* [Tor](https://arti.torproject.org/about): Arti, a full rewrite of the C Tor codebase
+* [Tailwind CSS v4](https://tailwindcss.com/blog/tailwindcss-v4): ground-up rewrite around a new Rust engine
 
 <!--
 The reason that the team decide to port to Rust. (excerpted from https://github.com/fish-shell/fish-shell/pull/9512)
@@ -965,14 +965,16 @@ The reason that the team decide to port to Rust. (excerpted from https://github.
 -->
 
 ---
-class: image-right image-width-50
----
 
-# Zed
 
-* A code editor built from scratch in Rust. (not a ... Vscode fork ...)
+# Rust Everywhere
 
-<img class="slide-image" style="--image-size: 1;" src="./zed-homepage.webp">
+* [Linux 7.0](https://www.phoronix.com/news/Linux-7.0-Rust): the "Rust experiment" is over
+* [Ruby 4.0](https://www.ruby-lang.org/en/news/2025/12/25/ruby-4-0-0-released/): ZJIT, CRuby's new JIT compiler, is written in Rust
+* [Astral](https://astral.sh/): uv, Ruff, and ty are taking over Python tooling
+* [VoidZero](https://voidzero.dev/): Oxlint, Oxfmt, and Rolldown are taking over JavaScript tooling
+* [Laravel Rust](https://laravel.com/blog/introducing-laravel-for-rust): Laravel's full-stack framework, now in Rust
+* [Zed](https://zed.dev/): a code editor built from scratch in Rust
 
 ---
 
