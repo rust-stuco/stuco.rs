@@ -1499,6 +1499,8 @@ We'll go through some of the important bits right now!
     * We have to take attendance every lecture
     * You get a maximum of 2 unexcused absences by StuCo guidelines
     * Request an excused absence by filling in the Excusals form on [stuco.rs](https://stuco.rs)
+        * Requests must include a reason; at most 4 excused absences
+        * Every 3 excused absences count as 1 unexcused absence
 * Homeworks are worth 100-150 points each
 * You need at least 1000 points to pass this course
 * There will be lots of extra credit!
