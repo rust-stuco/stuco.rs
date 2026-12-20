@@ -31,7 +31,7 @@ pub(super) fn Faq() -> Element {
         (
             "What is the attendance policy?",
             rsx! {
-                "Attendance is required! It is StuCo policy that students who have more than 2 unexcused absences will automatically fail the course. Additionally, every 3 excused absences count as 1 unexcused absence. Please read the "
+                "Attendance is required! It is StuCo policy that students who have more than 2 unexcused absences will automatically fail the course. Excused absences require a reason and are capped at 4, and every 3 excused absences count as 1 unexcused absence. Please read the "
                 a { href: "/syllabus.pdf", class: "text-secondary", "syllabus" }
                 " for more information."
             },
