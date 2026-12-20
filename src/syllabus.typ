@@ -162,7 +162,7 @@ You can follow the steps from the official Rust #unstyled-link("https://www.rust
 
 Attendance is required and will be taken via a survey or activity in lecture.
 
-*If you have more than 2 unexcused absences, then you will automatically fail the course.* This is a strict policy enforced by StuCo guidelines.
+*If you have 3 or more unexcused absences, then you will automatically fail the course.* This is a strict policy enforced by StuCo guidelines.
 
 == Excused Absences
 
@@ -170,9 +170,7 @@ If you need to miss a lecture, please request an excused absence by filling out 
 
 Every request must include a reason. We will generally approve absences due to illness, family emergencies, job interviews, and academic conflicts (such as exams). Other reasons are approved at the discretion of the instructors. Absences without an approved request count as unexcused.
 
-*You may have at most 4 excused absences.* Any absence beyond your 4th counts as unexcused, regardless of the reason. If you have a documented emergency (such as hospitalization), please talk to us and we will handle it on a case-by-case basis.
-
-*Every 3 excused absences convert into 1 unexcused absence.*
+*You may have at most 3 excused absences.* Any absence beyond your 3th counts as unexcused, regardless of the reason. If you have a documented emergency (such as hospitalization), please talk to us and we will handle it on a case-by-case basis.
 
 #pagebreak()
 
@@ -214,7 +212,7 @@ We anticipate that this course will require around 2-3 hours of your time a week
 
 To pass this course, students must:
 
-+ Attend lecture with *at most 2 unexcused absences*, where you may have at most 4 excused absences and every 3 excused absences counts as 1 unexcused absence. Please carefully review the #unstyled-link(<attendance>)[attendance policy].
++ Attend lecture with *at most 2 unexcused absences*, where you may have at most 3 excused absences. Please carefully review the #unstyled-link(<attendance>)[attendance policy].
 
 + Attain *at least 1000 points* through homework submissions, which are usually worth 100-150 points each. There will also be extra credit opportunities through bonus problems and feedback forms.
 
